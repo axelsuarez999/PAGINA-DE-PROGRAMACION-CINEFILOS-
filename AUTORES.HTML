@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autores - Cinefilos.net</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap');
+
+        body {
+            font-family: 'Outfit', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0a1428;
+            color: #e0e0e0;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #0a1428 0%, #0d6efd 100%);
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 3em;
+            font-weight: bold;
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        .author-card {
+            background-color: #1a3a52;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            animation: slideInUp 0.6s ease-out forwards;
+            opacity: 0;
+            transition: all 0.3s ease;
+        }
+
+        .author-card:nth-child(1) {
+            animation-delay: 0.1s;
+        }
+
+        .author-card:nth-child(2) {
+            animation-delay: 0.3s;
+        }
+
+        .author-card:nth-child(3) {
+            animation-delay: 0.5s;
+        }
+
+        .author-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(13, 110, 253, 0.4);
+            background-color: #2a5a7a;
+        }
+
+        .author-card h2 {
+            margin-top: 0;
+            animation: fadeInDown 0.6s ease-out;
+        }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+    <h1>Autores</h1>
+</head>
+
+<body>
+    <div class="header">
+        <h1>Conoce a los Autores de Cinefilos.net</h1>
+    </div>
+
+    <div class="content container">
+        <div class="author-card">
+            <h2>Axel Suarez</h2>
+            <p>Axel es un estudiante de técnica en informática que se desempeñó como responsable de la estructura
+                general del proyecto. Participó en el desarrollo del backend, asegurando el correcto funcionamiento e
+                integración de las distintas partes de la página. Además, trabajó en la organización de las secciones,
+                la lógica de navegación y la correcta disposición de los elementos, incluyendo animaciones y
+                posicionamiento, logrando una experiencia fluida y bien estructurada para el usuario.
+            </p>
+        </div>
+
+        <div class="author-card">
+            <h2>Lucas Barria</h2>
+            <p>Luca es un estudiante de técnica en informática que asumió el rol de encargado de la comercialización del
+                proyecto y de la documentación del mismo. Fue responsable de presentar y promocionar la página web,
+                comunicando de manera clara sus funcionalidades, beneficios y propuesta de valor a posibles clientes.
+
+                Además, se encargó de la elaboración y organización de la documentación técnica y funcional del
+                proyecto, incluyendo la descripción de procesos, la estructura del sistema y el uso de la plataforma. Su
+                trabajo contribuyó a mantener un registro ordenado y profesional, facilitando la comprensión del
+                proyecto y su futura mejora o mantenimiento.
+            </p>
+        </div>
+
+        <div class="author-card">
+            <h2>Facundo Saravia</h2>
+            <p>Facundo es un estudiante de desarrollo frontend con un perfil dinámico, creativo y orientado a los
+                detalles. Se destacó por su sólido manejo de la paleta de colores, logrando una identidad visual
+                coherente, moderna y atractiva para la página web. También colaboró en la organización visual de los
+                componentes, cuidando la jerarquía de la información y la correcta distribución de los elementos en
+                pantalla. Su aporte fue clave para lograr una página funcional, intuitiva y visualmente atractiva.</p>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+
+    <img src="gatoazul.png"
+        alt="Blue cat character with pointed ears and white grin gesturing with raised arm while surrounded by popcorn kernels spilling from a red bowl. The cat displays a joyful and excited expression. The scene evokes an entertainment and cinema atmosphere."
+        style="position: fixed; bottom: 20px; left: 20px; width: 50px; height: 50px;">
+
+    <a href="PROYECTO.HTML" target="_blank">
+        <button
+            style="position: fixed; bottom: 20px; right: 20px; padding: 10px 20px; background-color: #0d6efd; color: white; border: none; border-radius: 5px; cursor: pointer;">
+            Volver a la Página Principal
+        </button>
+    </a>
+</body>
+
+
+</html>

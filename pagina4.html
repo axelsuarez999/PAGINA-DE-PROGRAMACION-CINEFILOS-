@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina 2 - Cinefilos.net</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Cinefilos</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+
+        </div>
+
+    </nav>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap');
+
+        body {
+            font-family: 'Outfit', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0a1428;
+            color: #e0e0e0;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #0a1428 0%, #0d6efd 100%);
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 3em;
+            font-weight: bold;
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        .author-card {
+            background-color: #1a3a52;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            animation: slideInUp 0.6s ease-out forwards;
+            opacity: 0;
+            transition: all 0.3s ease;
+        }
+
+        .author-card:nth-child(1) {
+            animation-delay: 0.1s;
+        }
+
+        .author-card:nth-child(2) {
+            animation-delay: 0.3s;
+        }
+
+        .author-card:nth-child(3) {
+            animation-delay: 0.5s;
+        }
+
+        .author-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(13, 110, 253, 0.4);
+            background-color: #2a5a7a;
+        }
+
+        .author-card h2 {
+            margin-top: 0;
+            animation: fadeInDown 0.6s ease-out;
+        }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes glow {
+
+            0%,
+            100% {
+                box-shadow: 0 0 20px rgba(13, 110, 253, 0.5), inset 0 0 20px rgba(13, 110, 253, 0.2);
+            }
+
+            50% {
+                box-shadow: 0 0 40px rgba(13, 110, 253, 0.8), inset 0 0 30px rgba(13, 110, 253, 0.4);
+            }
+        }
+
+        .poster-container {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            padding: 40px 20px;
+            animation: slideInLeft 0.8s ease-out;
+        }
+
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .poster-image {
+            flex-shrink: 0;
+            animation: glow 3s ease-in-out infinite;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .poster-image img {
+            width: 250px;
+            height: auto;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        .poster-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .poster-content {
+            animation: fadeInRight 0.8s ease-out 0.2s forwards;
+            opacity: 0;
+        }
+
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .poster-content h1 {
+            font-size: 3em;
+            font-weight: bold;
+            margin: 0 0 20px 0;
+            background: linear-gradient(135deg, #0d6efd, #00d4ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .review-box {
+            background-color: #1a3a52;
+            border: 2px solid #0d6efd;
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 20px;
+            min-height: 200px;
+            transition: all 0.3s ease;
+        }
+
+        .review-box:hover {
+            box-shadow: 0 0 20px rgba(13, 110, 253, 0.5);
+            background-color: #2a5a7a;
+        }
+
+        .review-box h3 {
+            color: #00d4ff;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        .review-box textarea {
+            width: 100%;
+            background-color: #0a1428;
+            border: 1px solid #0d6efd;
+            border-radius: 8px;
+            color: #e0e0e0;
+            padding: 15px;
+            font-family: 'Outfit', sans-serif;
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .review-box textarea::placeholder {
+            color: #666;
+        }
+    </style>
+    <div class="poster-container">
+        <div class="poster-image">
+            <img src="spiderman3.jpg" alt="spider man">
+        </div>
+        <div class="poster-content">
+            <h1>Spider-Man 3</h1>
+            <div class="review-box">
+                <h3>Descripcion</h3>
+                <p1>Spider-Man 3 (2007) es una película de superhéroes dirigida por Sam Raimi, donde Peter Parker (Tobey
+                    Maguire) logra equilibrar su vida amorosa con Mary Jane y sus deberes como héroe. El conflicto surge
+                    cuando una entidad alienígena negra se vincula a su traje, potenciando sus habilidades pero
+                    despertando su lado más oscuro y vengativo.. </p1>
+            </div>
+        </div>
+    </div>
+    <div style="padding: 40px; text-align: center;">
+        <h1>Trailer</h1>
+    </div>
+    <div style="padding: 60px 40px; display: flex; justify-content: center;">
+        <video controls autoplay muted loop
+            style="width: 100%; max-width: 800px; border-radius: 8px; box-shadow: 0 4px 12px rgba(13, 110, 253, 0.7);">
+            <source src="spiderman-3.mp4" type="video/mp4">
+            Tu navegador no soporta el elemento de video.
+        </video>
+    </div>
+</head>
